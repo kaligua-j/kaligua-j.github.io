@@ -1,11 +1,28 @@
 ---
-title: "kaligua-j.github.io"
+title: "Kaligua Rochon"
+about:
+  template: jolla
+  image: images/avatar.png
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com
 ---
 
-This is a Quarto website.
+*Graduate Student at the University of British Columbia.*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Laboratory Technician at the Rieseberg Lab in the Beaty Biodiveristy Center and Research Technician for the British Columbia Conservation Foundation, with a focus on white sturgeon monitoring projects. 
 
-```{r}
-1 + 1
-```
+## Education
+
+University of British Columbia | Vancouver. BC
+MSc. in Applied Animal Biology | Sept 2026 - present
+
+University of British Columbia | Vancouver, BC
+B.Sc. in Applied Animal Biology (Honours) | Sept 2023 - May 2026
+
+## Experience
+
+*Grad Student, Honours Student, Research Assistant, Lab Tech, Volunteer, Research Intern*
+---
+

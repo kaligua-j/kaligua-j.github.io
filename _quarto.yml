@@ -3,12 +3,12 @@ project:
   output-dir: docs
 
 website:
-  title: "kaligua-j.github.io"
+  title: "Kaligua Rochon"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - courses.qmd
 
 format:
   html:

@@ -1,0 +1,13 @@
+---
+title: "Courses"
+---
+
+## Current Courses
+
+- STAT545B (Exploratory Data Analysis)
+- ZOOL503 (Comparative Animal Physiology Seminar)
+
+## Past Courses
+
+- STAT545A (Exploratory Data Analysis)
+- AQUA505 (Ecological Sustainability of Aquaculture)

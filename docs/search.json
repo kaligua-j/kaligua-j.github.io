@@ -2,15 +2,50 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "kaligua-j.github.io",
+    "title": "Kaligua Rochon",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Graduate Student at the University of British Columbia.\nLaboratory Technician at the Rieseberg Lab in the Beaty Biodiveristy Center and Research Technician for the British Columbia Conservation Foundation, with a focus on white sturgeon monitoring projects."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Kaligua Rochon",
+    "section": "Education",
+    "text": "Education\nUniversity of British Columbia | Vancouver. BC MSc. in Applied Animal Biology | Sept 2026 - present\nUniversity of British Columbia | Vancouver, BC B.Sc. in Applied Animal Biology (Honours) | Sept 2023 - May 2026"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Kaligua Rochon",
+    "section": "Experience",
+    "text": "Experience"
+  },
+  {
+    "objectID": "index.html#grad-student-honours-student-research-assistant-lab-tech-volunteer-research-intern",
+    "href": "index.html#grad-student-honours-student-research-assistant-lab-tech-volunteer-research-intern",
+    "title": "Kaligua Rochon",
+    "section": "Grad Student, Honours Student, Research Assistant, Lab Tech, Volunteer, Research Intern",
+    "text": "Grad Student, Honours Student, Research Assistant, Lab Tech, Volunteer, Research Intern"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "STAT545B (Exploratory Data Analysis)\nZOOL503 (Comparative Animal Physiology Seminar)"
+  },
+  {
+    "objectID": "courses.html#current-courses",
+    "href": "courses.html#current-courses",
+    "title": "Courses",
+    "section": "",
+    "text": "STAT545B (Exploratory Data Analysis)\nZOOL503 (Comparative Animal Physiology Seminar)"
+  },
+  {
+    "objectID": "courses.html#past-courses",
+    "href": "courses.html#past-courses",
+    "title": "Courses",
+    "section": "Past Courses",
+    "text": "Past Courses\n\nSTAT545A (Exploratory Data Analysis)\nAQUA505 (Ecological Sustainability of Aquaculture)"
   }
 ]
