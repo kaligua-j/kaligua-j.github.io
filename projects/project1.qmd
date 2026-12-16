@@ -2,3 +2,12 @@
 title: "Master's Thesis: Research Question 1"
 ---
 
+## The effects of hypoxia and hypercapnia on the development of white sturgeon larvae
+
+### Background
+
+After hatching, white sturgeon larvae spend the first two weeks of life hiding in the sediment of their spawning grounds. This allows them to develop while using little energy and hiding from predators. Due to the construction and operations of dams, the sediment and the water chemistry can change at these spawning grounds which may affect the survival and development of this endangered species.
+
+### Findings
+
+Preliminary results indicate that white sturgeon larvae may be more resistant to hypoxia and more susceptible to high CO~2~ than we expected. Further analysis in process.

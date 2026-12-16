@@ -1,4 +1,10 @@
 ---
-title: "Science Communication"
+title: "Science Writing"
+image: "images/writing.jpg"
 ---
 
+![](images/seiwhale.jpg)
+
+I write for the Canadian Encyclopedia. My articles have covered various topics related to marine life and ecosystems.
+
+[See my author's page and all of my articles](https://thecanadianencyclopedia.ca/en/author/kaligua-rochon). (More to come!)
