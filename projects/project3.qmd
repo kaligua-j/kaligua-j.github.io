@@ -1,14 +1,17 @@
 ---
 title: "Honours Research Project"
 ---
-## Seaweed is the Solution: the role of kelp in mitigating transcriptomic impacts of hypoxia in early Pacific herring development. 
+
+## Seaweed is the Solution: the role of kelp in mitigating transcriptomic impacts of hypoxia in early Pacific herring development.
+
+![](/images/prjt3.jpg)
 
 ### Background
 
-Climate change is leading to more frequent and intense hypoxia events here in the Pacific Northwest. This can be lethal to fish, especially early life stages that cannot move to escape the low dissolved oxygen areas. Seaweed is a photosynthetic organism that can produce it's own oxygen, supplying the waters around it. 
+Climate change is leading to more frequent and intense hypoxia events here in the Pacific Northwest. This can be lethal to fish, especially early life stages that cannot move to escape the low dissolved oxygen areas. Seaweed is a photosynthetic organism that can produce it's own oxygen, supplying the waters around it.
 
 This projected looked at how seaweeds could impact responses to hypoxia in Pacific herring embryos, specifically looking at gene expression of hypoxia-inducible factor 1-alpha.
 
 ### Findings
 
-We found that seaweed did indeed mitigate the impacts of hypoxia on a transcriptomic level. 
+We found that seaweed did indeed mitigate the impacts of hypoxia on a transcriptomic level.
