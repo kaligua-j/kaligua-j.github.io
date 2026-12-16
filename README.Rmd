@@ -1,0 +1,5 @@
+## My Personal Website
+
+The purpose of this website is to display information about me, in a context relevant to academia. I have added components of my CV so that I might use this website in the future. 
+
+Here is the link to my personal website: https://kaligua-j.github.io/
