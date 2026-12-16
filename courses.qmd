@@ -4,10 +4,10 @@ title: "Courses"
 
 ## Current Courses
 
-- STAT545B (Exploratory Data Analysis)
+- [STAT545B (Exploratory Data Analysis)](https://ubc-stat.github.io/stat545/)
 - ZOOL503 (Comparative Animal Physiology Seminar)
 
 ## Past Courses
 
-- STAT545A (Exploratory Data Analysis)
+- [STAT545A (Exploratory Data Analysis)](https://ubc-stat.github.io/stat545/)
 - AQUA505 (Ecological Sustainability of Aquaculture)

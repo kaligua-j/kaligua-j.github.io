@@ -1,0 +1,22 @@
+---
+title: "Media Interviews"
+image: "images/medintimg.jpg"
+---
+
+![](images/medintimg.jpg)
+
+# Broadcast Interviews
+
+## Dawson College wins international sustainability award by 'living the learning' by CBC News Montreal
+
+My CEGEP was recognized on an international level for it's sustainability initiatives. [Read and watch here](https://www.cbc.ca/news/canada/montreal/montreal-dawson-college-wins-international-sustainability-award-1.6518120).
+
+## Dawson College wins international sustainability award by City News Montreal
+
+The department I worked for won an international sustainability award. [See more here.](https://montreal.citynews.ca/2022/07/19/dawson-college-wins-international-sustainability-award/)
+
+# Text Interviews
+
+## A student community built on sustainability is definitely a Forces Avenir by the Dawson College Newsroom
+
+A project that I lead won \$5,000 for our sustainability and community-oriented projects. [Read more here.](https://www.dawsoncollege.qc.ca/news/a-student-community-built-on-sustainability-is-definitely-a-forces-avenir/)

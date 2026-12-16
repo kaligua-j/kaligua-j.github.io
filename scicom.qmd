@@ -1,0 +1,12 @@
+---
+title: "Science Communication"
+listing:
+  contents: 
+    - "interviews.qmd"
+    - "writing.qmd"
+  type: grid
+---
+
+::: callout-note
+Click on the image to see specific entries.
+:::
